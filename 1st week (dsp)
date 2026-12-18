@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyPUzxNZNsVn06ljVJKi30Ki",
+      "authorship_tag": "ABX9TyP0runxl8gUMSTyIPW2ql9h",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -28,7 +28,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 33,
+      "execution_count": null,
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
@@ -64,7 +64,7 @@
         "id": "dzs8qr49jZu8",
         "outputId": "1b399f5d-fb47-4747-a0bb-99922da344cd"
       },
-      "execution_count": 34,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -89,7 +89,7 @@
         "id": "PZqenACtjs6n",
         "outputId": "242f0436-6999-481b-c91e-b31b6040ee86"
       },
-      "execution_count": 35,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -115,7 +115,7 @@
         "id": "xuKipeGYnYWg",
         "outputId": "f4a63bc1-22b7-482c-b6e5-755238710e02"
       },
-      "execution_count": 36,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -141,7 +141,7 @@
         "id": "J647VJionX6O",
         "outputId": "1944d2a0-86cb-4df3-c29b-20a608d8381d"
       },
-      "execution_count": 37,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -171,7 +171,7 @@
         "id": "mhxAOo1lkZec",
         "outputId": "71e5fcdd-14e1-4ff4-c77d-0c966635ac16"
       },
-      "execution_count": 38,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -199,7 +199,7 @@
         "id": "bG0ngz18kZHt",
         "outputId": "a4b1c00b-4c0d-42bf-94cc-a4fd35cd1786"
       },
-      "execution_count": 39,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -225,7 +225,7 @@
         "id": "0ZvIgD-XllqN",
         "outputId": "4f466a46-7f49-4f03-a476-9fa18ea786f4"
       },
-      "execution_count": 40,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -251,7 +251,7 @@
         "id": "LtWpb16UmDKo",
         "outputId": "65cd014c-7490-4721-897a-39185e760c94"
       },
-      "execution_count": 41,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -279,7 +279,7 @@
         "id": "lgUi4Nn5mRJY",
         "outputId": "a8a5e6ec-e65d-4ee4-8083-9235c796c40d"
       },
-      "execution_count": 42,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -304,13 +304,196 @@
         "id": "8U0s9ASfnAiG",
         "outputId": "3c031195-d8ef-4f0b-8c1e-3b7f98b65d49"
       },
-      "execution_count": 43,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
             "[1 6]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "sales=np.random.randint(100,1000,(3,4,5))\n",
+        "print(\"Sales Data:\")\n",
+        "print(sales)"
+      ],
+      "metadata": {
+        "id": "xKpTbrT6xNwz",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "faf1f9e4-8b02-450d-f704-4e9c1d6994f9"
+      },
+      "execution_count": 57,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Sales Data:\n",
+            "[[[514 295 808 426 974]\n",
+            "  [667 486 782 995 583]\n",
+            "  [494 859 719 371 138]\n",
+            "  [254 405 245 558 509]]\n",
+            "\n",
+            " [[401 706 366 608 856]\n",
+            "  [199 290 462 641 273]\n",
+            "  [209 932 783 714 776]\n",
+            "  [101 822 976 491 578]]\n",
+            "\n",
+            " [[619 351 337 355 148]\n",
+            "  [730 547 762 261 646]\n",
+            "  [805 324 803 308 510]\n",
+            "  [995 956 969 213 325]]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 49,
+      "metadata": {
+        "id": "jNEXNnYRvN8h",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "d977ff8a-c927-472c-c881-3c22b9c5c97f"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "temperatures: [26 20 24 23 26 21 22 23]\n"
+          ]
+        }
+      ],
+      "source": [
+        "import numpy as np\n",
+        "temp=np.random.randint(20,27,8,)\n",
+        "print(\"temperatures:\",temp)\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "arr=np.random.choice(100,24,replace=False)+1\n",
+        "arr=arr.reshape(2,3,4)\n"
+      ],
+      "metadata": {
+        "id": "XvvgoiAzw9sC"
+      },
+      "execution_count": 56,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "vehicles=np.random.randint(10,101,(6,4))\n",
+        "print(\"vehicles count:\")\n",
+        "print(vehicles)"
+      ],
+      "metadata": {
+        "id": "0OtCZBrOwgmK",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "2e57fe1e-efc9-4b29-a494-6ba03faf0ed1"
+      },
+      "execution_count": 53,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "vehicles count:\n",
+            "[[40 70 37 24]\n",
+            " [14 82 13 50]\n",
+            " [45 18 21 32]\n",
+            " [55 58 17 69]\n",
+            " [11 53 82 33]\n",
+            " [67 42 74 95]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "attendence=np.random.randint(50,101,(3,5))\n",
+        "print(\"Attendence:\")\n",
+        "print(attendence)\n"
+      ],
+      "metadata": {
+        "id": "QpKURB2jwPxy",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "6f1669bb-1a29-4ae9-845a-518206cfe44a"
+      },
+      "execution_count": 52,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Attendence:\n",
+            "[[91 79 91 76 82]\n",
+            " [75 54 80 83 51]\n",
+            " [66 63 95 85 64]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "dice=np.random.randint(1,7,20)\n",
+        "print(\"Dice Results:\")"
+      ],
+      "metadata": {
+        "id": "yp5D5Ttpv3eh",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "60f50914-158c-46f1-cdaa-dcf0ec76f2b7"
+      },
+      "execution_count": 51,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Dice Results:\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "temp=np.linspace(1,50,11)\n",
+        "print(temp)"
+      ],
+      "metadata": {
+        "id": "9xQ3ppLmvpq0",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "3007e84f-76c6-4cc9-920f-8747a22b7b9a"
+      },
+      "execution_count": 50,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 1.   5.9 10.8 15.7 20.6 25.5 30.4 35.3 40.2 45.1 50. ]\n"
           ]
         }
       ]
